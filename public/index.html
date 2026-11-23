@@ -367,7 +367,7 @@
     <div class="header-mark"></div>
     <div>
       <h1>Pulse Check</h1>
-      <p class="meta">2026-W44 &nbsp;/&nbsp; 2026-11-02 18:57</p>
+      <p class="meta">2026-W47 &nbsp;/&nbsp; 2026-11-23 20:41</p>
     </div>
   </div>
   <div class="badges"><span class="badge">Hackernews</span><span class="badge">Reddit</span></div>
@@ -377,18 +377,18 @@
   <div class="topic-hero">
     <div class="topic-hero-label">Monitoring Topic</div>
     <div class="topic-hero-value">productivity and collaboration software tools</div>
-    <div class="topic-hero-meta">2026-W44 &nbsp;&bull;&nbsp; 2026-11-02 18:57 &nbsp;&bull;&nbsp; Hackernews / Reddit</div>
+    <div class="topic-hero-meta">2026-W47 &nbsp;&bull;&nbsp; 2026-11-23 20:41 &nbsp;&bull;&nbsp; Hackernews / Reddit</div>
   </div>
 
   <div class="cards">
     <div class="card">
       <div class="card-label">Total Reviews</div>
-      <div class="card-value">91</div>
+      <div class="card-value">65</div>
       <div class="card-sub">collected this week</div>
     </div>
     <div class="card">
       <div class="card-label">By Source</div>
-      <div class="source-bar"><div class="source-row"><div class="source-name"><span class="src-dot" style="background:#fb923c"></span>Hackernews</div><div class="bar-track"><div class="bar-fill" style="width:33%;background:#fb923c"></div></div><span class="bar-count">30</span></div><div class="source-row"><div class="source-name"><span class="src-dot" style="background:#ff6314"></span>Reddit</div><div class="bar-track"><div class="bar-fill" style="width:67%;background:#ff6314"></div></div><span class="bar-count">61</span></div></div>
+      <div class="source-bar"><div class="source-row"><div class="source-name"><span class="src-dot" style="background:#fb923c"></span>Hackernews</div><div class="bar-track"><div class="bar-fill" style="width:42%;background:#fb923c"></div></div><span class="bar-count">27</span></div><div class="source-row"><div class="source-name"><span class="src-dot" style="background:#ff6314"></span>Reddit</div><div class="bar-track"><div class="bar-fill" style="width:58%;background:#ff6314"></div></div><span class="bar-count">38</span></div></div>
     </div>
     <div class="card">
       <div class="card-label">Overall Sentiment</div>
@@ -423,6 +423,7 @@
 <button class="tab-btn" onclick="switchTab(1)">2. Overall Sentiment</button>
 <button class="tab-btn" onclick="switchTab(2)">3. Emerging or Unusual Signals</button>
 <button class="tab-btn" onclick="switchTab(3)">4. Specific Product Features, Competitors, or Pain Points Mentioned Repeatedly</button>
+<button class="tab-btn" onclick="switchTab(4)">Raw Stats</button>
 </div><div id="tabContent"><div class="tab-pane active" id="tab-0">
 <p><strong>Positive Themes:</strong></p>
 
@@ -489,12 +490,26 @@
 <li><strong>&quot;Product doesn&#x27;t solve a problem&quot; / &quot;No real definition of target group&quot; / &quot;Lack of consistency&quot;:</strong> Fundamental reasons for distribution failure (Review 12).</li>
 <li><strong>&quot;Empty dashboard with five different menus and no onboarding&quot;:</strong> A major user drop-off point (Review 16).</li>
 <li><strong>Balancing multiple ventures:</strong> Difficulty in splitting focus between a SaaS and other projects (e.g., YouTube channel) (Review 8).</li>
-</ul></div>
+</ul>
+
+<hr>
+</div>
+<div class="tab-pane" id="tab-4">
+<ul>
+<li>Capterra: 0 reviews</li>
+<li>Hackernews: 3 reviews</li>
+<li>Reddit: 23 posts/comments</li>
+</ul>
+
+<hr>
+
+<p><em>Generated automatically by the Review Mining Pipeline</em></p>
+</div>
 </div>
   </div>
 </main>
 
-<footer>Pulse Check &nbsp;/&nbsp; 2026-11-02 18:57 &nbsp;&bull;&nbsp; Powered by Gemini AI</footer>
+<footer>Pulse Check &nbsp;/&nbsp; 2026-11-23 20:41 &nbsp;&bull;&nbsp; Powered by Gemini AI</footer>
 
 <script>
   function switchTab(idx) {
@@ -520,8 +535,8 @@
     new Chart(document.getElementById('volumeChart'), {
       type: 'bar',
       data: {
-        labels: ["2026-W37", "2026-W44"],
-        datasets: [{ label: 'Reviews', data: [65, 26],
+        labels: ["2026-W37"],
+        datasets: [{ label: 'Reviews', data: [65],
           backgroundColor: 'rgba(34,211,238,0.55)', borderColor: '#22d3ee',
           borderWidth: 1, borderRadius: 3, borderSkipped: false }]
       },
@@ -534,7 +549,7 @@
       }
     });
 
-    var srcData   = {"hackernews": 30, "reddit": 61};
+    var srcData   = {"hackernews": 27, "reddit": 38};
     var srcNames  = Object.keys(srcData);
     var srcCounts = srcNames.map(function(k) { return srcData[k]; });
     var srcColorMap = { reddit: '#ff6314', hackernews: '#fb923c', capterra: '#34d399' };
